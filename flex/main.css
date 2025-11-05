@@ -1,0 +1,20 @@
+.box{
+  background-color: cornflowerblue;
+  padding: 20px;
+list-style: none;
+display:flex;
+height: 400px;
+/* align-items: center; */
+flex-wrap: wrap-reverse;
+align-content: stretch;
+}
+.item{
+  background-color: darkred;
+  margin: 10px;
+  text-align: center;
+  width: 300px;
+  height: 100px;
+}
+/* .item3{
+  height: 200px;
+} */

@@ -1,0 +1,21 @@
+.box {
+	background-image: linear-gradient(gold, black, green);
+	width: 500px;
+	height: 400px;
+	/* background-color: blue; */
+}
+.info {
+	background-image: linear-gradient(red, gold, green);
+	width: 500px;
+	height: 400px;
+}
+.part {
+	background-image: radial-gradient(green, blue, red);
+	width: 500px;
+	height: 400px;
+}
+p{
+  background-image: linear-gradient(aqua, gold, blue, red);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}

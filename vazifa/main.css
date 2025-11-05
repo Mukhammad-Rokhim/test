@@ -1,0 +1,80 @@
+#lorem {
+	text-align: center;
+	padding: 30px;
+	color: darkgreen;
+}
+.box {
+	padding: 10px;
+	margin: 50px;
+	color: brown;
+	font-size: 20px;
+}
+#lorem1 {
+	width: 1000px;
+	height: 15px;
+	background-color: blue;
+	border-radius: 30px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+#man {
+	background-color: mistyrose;
+	border: 15px solid sienna;
+	margin: 100px;
+	border-radius: 10px;
+}
+.p1 {
+	background-color: tomato;
+}
+.p2 {
+	background-color: orange;
+}
+.p3 {
+	background-color: dodgerblue;
+}
+.p4 {
+	background-color: mediumseagreen;
+}
+.p5 {
+	background-color: violet;
+}
+.p6 {
+	background-color: lightgray;
+}
+.p7 {
+	background-color: slateblue;
+}
+.p8 {
+	background-color: gray;
+}
+#le{
+font-style: italic;
+font-weight: 400;
+}
+#we{
+	text-transform: lowercase;
+	text-indent: 25px;
+	text-decoration: solid black;
+}
+#ggg{
+	font-weight: 600;
+}
+#ppp{
+	letter-spacing: 20px;
+}
+#rrr{
+	letter-spacing: 10px;
+}
+#ttt{
+line-height: 20px;
+}
+.kkk{
+	text-transform: capitalize;
+}
+.zzz{
+	text-transform: uppercase;
+}
+.bbb{
+	text-transform: lowercase;
+}

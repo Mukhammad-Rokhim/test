@@ -1,0 +1,71 @@
+* {
+	margin: 0%;
+	padding: 0%;
+}
+.item {
+	background-color: chartreuse;
+	text-align: center;
+	color: rgb(9, 86, 86);
+	width: 500px;
+	transition: all 2s;
+	height: 50px;
+}
+.item:hover {
+	background-color: crimson;
+	color: deepskyblue;
+	width: 800px;
+	height: 200px;
+	border-radius: 50px;
+	font-family: 'Courier New', Courier, monospace;
+	cursor: pointer;
+}
+
+.item:active {
+	background-color: black;
+	color: cyan;
+	letter-spacing: 20px;
+	text-decoration: underline aqua;
+}
+
+.text {
+	background-color: violet;
+	padding: 20px;
+	list-style: none;
+}
+
+.bugun{
+	margin: 20px;
+	text-align: center;
+	font-size: 48px;
+	background-color: gold;
+}
+
+.bugun:not(:last-child):hover {
+	background-color: blanchedalmond;
+	padding: 20px;
+	border-radius: 20px;
+}
+.mem{
+  list-style: none;
+  padding: 25px;
+  background-color: crimson;
+}
+.ror{
+background-color: blue;
+text-align: center;
+font-size: 48px;
+margin: 20px;
+}
+.ror:not(:last-child){
+padding: 20px;
+border-radius: 35px;
+padding: 26px;
+}
+.ror:hover{
+  background-color: chartreuse;
+}
+
+*::selection {
+	background-color: rgb(0, 209, 17);
+	color: rgb(3, 72, 8);
+}

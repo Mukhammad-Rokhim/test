@@ -1,0 +1,12 @@
+* {
+  margin: 0;
+padding: 0;
+box-sizing: 0;
+}
+.item{
+  max-width: 700px;
+  background-color: burlywood;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+}
